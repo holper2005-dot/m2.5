@@ -1,0 +1,11 @@
+{
+  "name": "hollow-watch",
+  "version": "0.3.0-dev",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "serve": "python3 -m http.server 8080 -d web",
+    "e2e": "python3 tools/e2e.py && python3 tools/e2e_m2.py"
+  }
+}
