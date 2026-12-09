@@ -23,11 +23,11 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Build Debug APK
-        working-directory: ПУТЬ_К_ANDROID_В_M2_5
+        working-directory: "HollowWatch_M3 (14)/hollow-watch/android"
         run: gradle assembleDebug --stacktrace
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: hollow-watch-m2-5-apk
-          path: ПУТЬ_К_ANDROID_В_M2_5/app/build/outputs/apk/debug/*.apk
+          path: "HollowWatch_M3 (14)/hollow-watch/android/app/build/outputs/apk/debug/*.apk"
